@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Informático</title>
+    <link rel="stylesheet" href="estilo.css">
+
+    <style>
+        .quiz-box {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            border-left: 6px solid #2563eb;
+        }
+
+        .quiz-box p {
+            font-size: 18px;
+        }
+
+        .quiz-btn {
+            display: block;
+            width: 100%;
+            margin: 8px 0;
+            padding: 12px;
+            background: #1e3a8a;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 16px;
+        }
+
+        .quiz-btn:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        .resultado {
+            font-weight: bold;
+            margin-top: 10px;
+            font-size: 17px;
+        }
+
+        #final {
+            margin-top: 20px;
+            padding: 20px;
+            background: #f8fafc;
+            border-left: 6px solid #16a34a;
+            border-radius: 12px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <h1 class="titulo">Mini Quiz Informático</h1>
+        <p class="texto">Responde las preguntas y demuestra tus conocimientos básicos de informática.</p>
+
+        <!-- PREGUNTA 1 -->
+        <div class="quiz-box">
+            <p><strong>1. ¿Qué es hardware?</strong></p>
+            <button class="quiz-btn" onclick="respuesta(1, true)">Partes físicas</button>
+            <button class="quiz-btn" onclick="respuesta(1, false)">Programas</button>
+            <p id="resultado1" class="resultado"></p>
+        </div>
+
+        <!-- PREGUNTA 2 -->
+        <div class="quiz-box">
+            <p><strong>2. ¿Qué es software?</strong></p>
+            <button class="quiz-btn" onclick="respuesta(2, true)">Programas</button>
+            <button class="quiz-btn" onclick="respuesta(2, false)">Partes físicas</button>
+            <p id="resultado2" class="resultado"></p>
+        </div>
+
+        <!-- PREGUNTA 3 -->
+        <div class="quiz-box">
+            <p><strong>3. ¿Para qué sirve el mouse?</strong></p>
+            <button class="quiz-btn" onclick="respuesta(3, true)">Mover y seleccionar elementos</button>
+            <button class="quiz-btn" onclick="respuesta(3, false)">Mostrar imágenes</button>
+            <p id="resultado3" class="resultado"></p>
+        </div>
+
+        <!-- RESULTADO FINAL -->
+        <div id="final"></div>
+
+        <button class="quiz-btn" onclick="mostrarFinal()">Ver resultado final</button>
+
+    </div>
+
+    <a class="btn-volver" href="index.html">⟵ Volver al menú</a>
+</div>
+
+<script src="java.js"></script>
+</body>
+</html>

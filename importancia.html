@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Importancia de la Informática</title>
+    <link rel="stylesheet" href="estilo.css">
+
+    <style>
+        /* --- ESTILO EXTRA PARA TARJETAS INTERACTIVAS --- */
+
+        .accordion {
+            background: #ffffff;
+            padding: 15px 20px;
+            margin-bottom: 12px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: 600;
+            border-left: 5px solid #2563eb;
+            transition: 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        .accordion:hover {
+            background: #eff6ff;
+            transform: translateX(3px);
+        }
+
+        .panel {
+            padding: 0 20px;
+            margin-top: -5px;
+            display: none;
+            background: #f8fafc;
+            border-radius: 0 0 10px 10px;
+            border-left: 5px solid #1e3a8a;
+            animation: fade 0.4s;
+        }
+
+        .panel p,
+        .panel ul {
+            margin: 15px 0;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        @keyframes fade {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1 class="titulo">Importancia de la Informática</h1>
+        <p class="texto">
+            La informática forma parte de nuestra vida cotidiana. Haz clic en cada sección
+            para ver por qué es tan importante hoy en día.
+        </p>
+
+        <!-- 🔵 TARJETA 1 -->
+        <div class="accordion">📚 Facilita el Aprendizaje</div>
+        <div class="panel">
+            <p>
+                Gracias a la informática podemos acceder a cursos, tutoriales, libros digitales
+                y plataformas educativas desde cualquier lugar del mundo.
+            </p>
+            <ul>
+                <li>Aprender a tu ritmo</li>
+                <li>Videos y clases gratuitas</li>
+                <li>Acceso a bibliotecas digitales</li>
+            </ul>
+        </div>
+
+        <!-- 🔵 TARJETA 2 -->
+        <div class="accordion">💼 Acceso a Mejores Trabajos</div>
+        <div class="panel">
+            <p>
+                Muchas empresas requieren conocimientos básicos de informática.
+                Saber usar una computadora abre oportunidades laborales que antes
+                no estaban disponibles.
+            </p>
+            <ul>
+                <li>Uso de programas de oficina</li>
+                <li>Trabajo remoto</li>
+                <li>Creación de CV digitales</li>
+            </ul>
+        </div>
+
+        <!-- 🔵 TARJETA 3 -->
+        <div class="accordion">📲 Mejora la Comunicación Digital</div>
+        <div class="panel">
+            <p>
+                Hoy nos comunicamos a través de videollamadas, correos, chats y redes sociales.
+                La informática nos mantiene conectados con familiares, amigos y trabajos.
+            </p>
+            <ul>
+                <li>Videollamadas</li>
+                <li>Correos electrónicos</li>
+                <li>Chats instantáneos</li>
+            </ul>
+        </div>
+
+        <!-- 🔵 TARJETA 4 -->
+        <div class="accordion">⚡ Aumenta la Productividad</div>
+        <div class="panel">
+            <p>
+                Las computadoras permiten hacer tareas más rápido y con mejor organización.
+            </p>
+            <ul>
+                <li>Crear documentos y reportes</li>
+                <li>Organizar información</li>
+                <li>Automatizar tareas</li>
+            </ul>
+        </div>
+
+        <!-- 🔵 TARJETA 5 -->
+        <div class="accordion">🧩 Ayuda a Resolver Problemas Diarios</div>
+        <div class="panel">
+            <p>
+                Desde buscar información hasta realizar trámites, la informática simplifica
+                muchas actividades cotidianas.
+            </p>
+            <ul>
+                <li>Pagar servicios en línea</li>
+                <li>Buscar direcciones o información</li>
+                <li>Realizar trámites sin salir de casa</li>
+            </ul>
+        </div>
+
+        <!-- 🔵 TARJETA EXTRA -->
+        <div class="accordion">🌐 Conecta al Mundo</div>
+        <div class="panel">
+            <p>
+                La informática acorta distancias, une culturas y permite que millones de personas
+                compartan ideas, conocimientos y experiencias.
+            </p>
+        </div>
+
+    </div>
+
+    <a class="btn-volver" href="index.html">⟵ Volver al menú</a>
+</div>
+
+<!-- 🔥 SCRIPT INTERACTIVO -->
+<script>
+    const acc = document.getElementsByClassName("accordion");
+
+    for (let i = 0; i < acc.length; i++) {
+        acc[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+
+            let panel = this.nextElementSibling;
+            panel.style.display = panel.style.display === "block" ? "none" : "block";
+        });
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Partes de una Computadora</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1 class="titulo">Partes Principales de una Computadora</h1>
+        <p class="texto">
+            Haz clic en cada parte de la computadora para conocer su función.  
+            Esta actividad es divertida y te ayudará a aprender de manera sencilla.
+        </p>
+
+        <!-- IMAGEN INTERACTIVA -->
+        <div class="pc-interactiva">
+            <img src="image.png" alt="PC" class="pc-img">
+
+            <!-- BOTONES INVISIBLES SOBRE LA IMAGEN -->
+            <div class="btn-area" style="top: 20%; left: 60%;" onclick="mostrarInfo('monitor')"></div>
+            <div class="btn-area" style="top: 55%; left: 25%;" onclick="mostrarInfo('cpu')"></div>
+            <div class="btn-area" style="top: 80%; left: 60%;" onclick="mostrarInfo('teclado')"></div>
+            <div class="btn-area" style="top: 20%; left: 60%;" onclick="mostrarInfo('mouse')"></div>
+        </div>
+
+        <!-- CUADRO DE INFORMACIÓN -->
+        <div id="infoBox" class="info-box oculto">
+            <h2 id="infoTitulo"></h2>
+            <p id="infoTexto"></p>
+        </div>
+
+    </div>
+
+    <a class="btn-volver" href="index.html">⟵ Volver al menú</a>
+</div>
+
+<script src="partespc.js"></script>
+</body>
+</html>

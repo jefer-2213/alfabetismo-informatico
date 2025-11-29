@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Preguntas de Reflexión</title>
+    <link rel="stylesheet" href="estilo.css">
+
+    <style>
+        .pregunta-box {
+            margin-bottom: 20px;
+        }
+
+        .pregunta-texto {
+            font-weight: bold;
+            margin-bottom: 8px;
+            font-size: 17px;
+        }
+
+        .respuesta-area {
+            width: 100%;
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            font-size: 15px;
+            resize: none;
+        }
+
+        .guardar-btn {
+            margin-top: 8px;
+            padding: 8px 15px;
+            background: #0056b3;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .guardar-btn:hover {
+            background: #003d80;
+        }
+
+        .mensaje-guardado {
+            color: green;
+            font-size: 14px;
+            margin-top: 5px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Preguntas de Reflexión</h2>
+    <p>Escribe tus respuestas. Esto ayuda a reforzar lo aprendido.</p>
+
+    <div class="pregunta-box">
+        <p class="pregunta-texto">1. ¿Qué uso le das a la computadora?</p>
+        <textarea class="respuesta-area" id="r1" rows="3"></textarea>
+        <button class="guardar-btn" onclick="guardar(1)">Guardar</button>
+        <p id="m1" class="mensaje-guardado">✔ Respuesta guardada</p>
+    </div>
+
+    <div class="pregunta-box">
+        <p class="pregunta-texto">2. ¿Qué te gustaría aprender?</p>
+        <textarea class="respuesta-area" id="r2" rows="3"></textarea>
+        <button class="guardar-btn" onclick="guardar(2)">Guardar</button>
+        <p id="m2" class="mensaje-guardado">✔ Respuesta guardada</p>
+    </div>
+
+    <div class="pregunta-box">
+        <p class="pregunta-texto">3. ¿La informática ha mejorado tu vida?</p>
+        <textarea class="respuesta-area" id="r3" rows="3"></textarea>
+        <button class="guardar-btn" onclick="guardar(3)">Guardar</button>
+        <p id="m3" class="mensaje-guardado">✔ Respuesta guardada</p>
+    </div>
+
+    <div class="pregunta-box">
+        <p class="pregunta-texto">4. ¿Qué riesgos conoces del internet?</p>
+        <textarea class="respuesta-area" id="r4" rows="3"></textarea>
+        <button class="guardar-btn" onclick="guardar(4)">Guardar</button>
+        <p id="m4" class="mensaje-guardado">✔ Respuesta guardada</p>
+    </div>
+
+    <div class="pregunta-box">
+        <p class="pregunta-texto">5. ¿Te parece útil esta charla?</p>
+        <textarea class="respuesta-area" id="r5" rows="3"></textarea>
+        <button class="guardar-btn" onclick="guardar(5)">Guardar</button>
+        <p id="m5" class="mensaje-guardado">✔ Respuesta guardada</p>
+    </div>
+</div>
+
+<a class="volver" href="index.html">⬅ Volver al menú</a>
+
+<script>
+function guardar(num) {
+    let mensaje = document.getElementById("m" + num);
+    mensaje.style.display = "block";
+
+    setTimeout(() => {
+        mensaje.style.display = "none";
+    }, 1500);
+}
+</script>
+
+</body>
+</html>

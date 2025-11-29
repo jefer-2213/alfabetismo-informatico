@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Conociendo la Computadora</title>
+    <link rel="stylesheet" href="estilo.css">
+    <style>
+        /* --- ESTILO EXTRA PARA TARJETAS INTERACTIVAS --- */
+
+        .accordion {
+            background: #ffffff;
+            padding: 15px 20px;
+            margin-bottom: 12px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: 600;
+            border-left: 5px solid #2563eb;
+            transition: 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        .accordion:hover {
+            background: #eff6ff;
+            transform: translateX(3px);
+        }
+
+        .panel {
+            padding: 0 20px;
+            margin-top: -5px;
+            display: none;
+            background: #f8fafc;
+            border-radius: 0 0 10px 10px;
+            border-left: 5px solid #1e3a8a;
+            animation: fade 0.4s;
+        }
+
+        .panel p, .panel ul {
+            margin: 15px 0;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        @keyframes fade {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1 class="titulo">Conociendo la Computadora</h1>
+        <p class="texto">Haz clic en cada sección para aprender más de forma sencilla y entretenida.</p>
+
+        <!-- 🔵 TARJETA 1 -->
+        <div class="accordion">🖥️ Partes Principales</div>
+        <div class="panel">
+            <ul>
+                <li><strong>Monitor:</strong> Muestra lo que sucede en la computadora.</li>
+                <li><strong>Teclado:</strong> Permite escribir y dar comandos.</li>
+                <li><strong>Mouse:</strong> Ayuda a seleccionar, mover y abrir programas.</li>
+                <li><strong>CPU / Torre:</strong> El cerebro donde se procesan todas las operaciones.</li>
+            </ul>
+        </div>
+
+        <!-- 🔵 TARJETA 2 -->
+        <div class="accordion">⚙️ Componentes de la Computadora</div>
+        <div class="panel">
+            <ul>
+                <li><strong>Hardware:</strong> Todas las partes físicas, como teclado, monitor, CPU.</li>
+                <li><strong>Software:</strong> Programas como Word, navegadores, videojuegos.</li>
+                <li><strong>Periféricos:</strong> Impresoras, cámaras, USB, audífonos.</li>
+            </ul>
+        </div>
+
+        <!-- 🔵 TARJETA 3 -->
+        <div class="accordion">🧠 ¿Cómo funciona una computadora?</div>
+        <div class="panel">
+            <p>
+                Una computadora recibe información, la procesa y muestra resultados.
+                Funciona gracias al trabajo conjunto del hardware + software.
+            </p>
+            <ul>
+                <li>El usuario da instrucciones.</li>
+                <li>La CPU las procesa.</li>
+                <li>El monitor muestra el resultado.</li>
+            </ul>
+        </div>
+
+        <!-- 🔵 TARJETA 4 -->
+        <div class="accordion">💡 Datos curiosos</div>
+        <div class="panel">
+            <ul>
+                <li>La primera computadora ocupaba una habitación entera.</li>
+                <li>Hoy un celular tiene más potencia que las primeras computadoras.</li>
+                <li>El teclado actual se basa en máquinas de escribir antiguas.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <a class="btn-volver" href="index.html">⟵ Volver al menú</a>
+</div>
+
+<!-- 🔥 SCRIPT PARA HACERLO INTERACTIVO -->
+<script>
+    const acc = document.getElementsByClassName("accordion");
+
+    for (let i = 0; i < acc.length; i++) {
+        acc[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+
+            let panel = this.nextElementSibling;
+            panel.style.display = panel.style.display === "block" ? "none" : "block";
+        });
+    }
+</script>
+
+</body>
+</html>
